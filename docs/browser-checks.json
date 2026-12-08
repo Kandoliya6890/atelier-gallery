@@ -1,0 +1,19 @@
+{
+  "screenshots": 99,
+  "issues": [],
+  "checks": [
+    "Public route rendering",
+    "Local images loaded",
+    "Collection search",
+    "Artwork zoom dialog",
+    "Enquiry submission and confirmation",
+    "Visit reservation and confirmation",
+    "Private enquiry response retrieval",
+    "Staff login",
+    "All studio lists and forms",
+    "Create, edit and delete classification",
+    "Mobile navigation",
+    "Responsive overflow checks",
+    "Newsletter subscription"
+  ]
+}

@@ -1,0 +1,695 @@
+[
+  {
+    "file": "001-home.jpg",
+    "title": "Home",
+    "path": "/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "002-section-001-home-1.jpg",
+    "title": "Home / Art, beyond the frame.",
+    "path": "/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "003-section-001-home-2.jpg",
+    "title": "Home / On the walls. On your mind.",
+    "path": "/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "004-section-001-home-3.jpg",
+    "title": "Home / A few things we can\u2019t look past.",
+    "path": "/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "005-section-001-home-4.jpg",
+    "title": "Home / Art isn\u2019t a thing. It\u2019s a thread between us.",
+    "path": "/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "006-section-001-home-5.jpg",
+    "title": "Home / Meet the perspective shifters.",
+    "path": "/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "007-section-001-home-6.jpg",
+    "title": "Home / A little art. In your inbox.",
+    "path": "/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "008-collection.jpg",
+    "title": "Collection",
+    "path": "/collection/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "009-section-008-collection-1.jpg",
+    "title": "Collection / Find your kind of art. \u2733",
+    "path": "/collection/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "010-section-008-collection-2.jpg",
+    "title": "Collection / Section 2",
+    "path": "/collection/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "011-artwork-detail.jpg",
+    "title": "Artwork detail",
+    "path": "/artwork/1/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "012-section-011-artwork-detail-1.jpg",
+    "title": "Artwork detail / A quieter kind of chaos",
+    "path": "/artwork/1/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "013-section-011-artwork-detail-2.jpg",
+    "title": "Artwork detail / It caught your eye.",
+    "path": "/artwork/1/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "014-section-011-artwork-detail-3.jpg",
+    "title": "Artwork detail / Keep looking.",
+    "path": "/artwork/1/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "015-exhibitions.jpg",
+    "title": "Exhibitions",
+    "path": "/exhibitions/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "016-section-015-exhibitions-1.jpg",
+    "title": "Exhibitions / Space to see differently. \u2733",
+    "path": "/exhibitions/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "017-section-015-exhibitions-2.jpg",
+    "title": "Exhibitions / Nature, unravelled",
+    "path": "/exhibitions/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "018-exhibition-detail.jpg",
+    "title": "Exhibition detail",
+    "path": "/exhibition/1/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "019-section-018-exhibition-detail-1.jpg",
+    "title": "Exhibition detail / Nature, unravelled",
+    "path": "/exhibition/1/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "020-section-018-exhibition-detail-2.jpg",
+    "title": "Exhibition detail / Look a little closer.",
+    "path": "/exhibition/1/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "021-section-018-exhibition-detail-3.jpg",
+    "title": "Exhibition detail / In this exhibition.",
+    "path": "/exhibition/1/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "022-artists.jpg",
+    "title": "Artists",
+    "path": "/artists/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "023-section-022-artists-1.jpg",
+    "title": "Artists / Different hands. Shared curiosity. \u2733",
+    "path": "/artists/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "024-section-022-artists-2.jpg",
+    "title": "Artists / Section 2",
+    "path": "/artists/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "025-artist-profile.jpg",
+    "title": "Artist profile",
+    "path": "/artist/1/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "026-section-025-artist-profile-1.jpg",
+    "title": "Artist profile / Mira Shah",
+    "path": "/artist/1/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "027-section-025-artist-profile-2.jpg",
+    "title": "Artist profile / A world of their own.",
+    "path": "/artist/1/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "028-about-the-atelier.jpg",
+    "title": "About the atelier",
+    "path": "/about/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "029-section-028-about-the-atelier-1.jpg",
+    "title": "About the atelier / Not a white box. An open mind. \u2733",
+    "path": "/about/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "030-section-028-about-the-atelier-2.jpg",
+    "title": "About the atelier / Gallery photograph",
+    "path": "/about/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "031-section-028-about-the-atelier-3.jpg",
+    "title": "About the atelier / Art belongs to everyone.",
+    "path": "/about/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "032-plan-a-visit.jpg",
+    "title": "Plan a visit",
+    "path": "/visit/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "033-section-032-plan-a-visit-1.jpg",
+    "title": "Plan a visit / Your next perspective. \u2197",
+    "path": "/visit/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "034-section-032-plan-a-visit-2.jpg",
+    "title": "Plan a visit / Make some space for art.",
+    "path": "/visit/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "035-contact.jpg",
+    "title": "Contact",
+    "path": "/contact/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "036-section-035-contact-1.jpg",
+    "title": "Contact / Every connection starts somewhere.",
+    "path": "/contact/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "037-section-035-contact-2.jpg",
+    "title": "Contact / What\u2019s on your mind?",
+    "path": "/contact/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "038-track-an-enquiry.jpg",
+    "title": "Track an enquiry",
+    "path": "/track/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "039-section-038-track-an-enquiry-1.jpg",
+    "title": "Track an enquiry / Follow the thread. \u2733",
+    "path": "/track/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "040-section-038-track-an-enquiry-2.jpg",
+    "title": "Track an enquiry / Where did we leave off?",
+    "path": "/track/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "041-curator-login.jpg",
+    "title": "Curator login",
+    "path": "/studio/login/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "042-artwork-2---collection-record.jpg",
+    "title": "Artwork 2 \u2014 collection record",
+    "path": "/artwork/2/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "043-artwork-3---collection-record.jpg",
+    "title": "Artwork 3 \u2014 collection record",
+    "path": "/artwork/3/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "044-artwork-4---collection-record.jpg",
+    "title": "Artwork 4 \u2014 collection record",
+    "path": "/artwork/4/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "045-artwork-5---collection-record.jpg",
+    "title": "Artwork 5 \u2014 collection record",
+    "path": "/artwork/5/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "046-artwork-6---collection-record.jpg",
+    "title": "Artwork 6 \u2014 collection record",
+    "path": "/artwork/6/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "047-artist-2---profile.jpg",
+    "title": "Artist 2 \u2014 profile",
+    "path": "/artist/2/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "048-exhibition-2---detail.jpg",
+    "title": "Exhibition 2 \u2014 detail",
+    "path": "/exhibition/2/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "049-artist-3---profile.jpg",
+    "title": "Artist 3 \u2014 profile",
+    "path": "/artist/3/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "050-exhibition-3---detail.jpg",
+    "title": "Exhibition 3 \u2014 detail",
+    "path": "/exhibition/3/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "051-collection-search-result.jpg",
+    "title": "Collection search result",
+    "path": "/collection/?q=quieter",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "052-collection-empty-state.jpg",
+    "title": "Collection empty state",
+    "path": "/collection/?q=nomatchingwork",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "053-enquiry-confirmation.jpg",
+    "title": "Enquiry confirmation",
+    "path": "/enquiry/success/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "054-section-053-enquiry-confirmation-1.jpg",
+    "title": "Enquiry confirmation / A good beginning.",
+    "path": "/enquiry/success/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "055-visit-confirmation.jpg",
+    "title": "Visit confirmation",
+    "path": "/booking/success/",
+    "group": "Public pages",
+    "kind": "Full page"
+  },
+  {
+    "file": "056-section-055-visit-confirmation-1.jpg",
+    "title": "Visit confirmation / See you at the atelier.",
+    "path": "/booking/success/",
+    "group": "Section close-ups",
+    "kind": "Section"
+  },
+  {
+    "file": "057-enquiry-tracking-response.jpg",
+    "title": "Enquiry tracking \u2014 curator response",
+    "path": "/track/",
+    "group": "Public pages",
+    "kind": "Response state"
+  },
+  {
+    "file": "058-studio-dashboard.jpg",
+    "title": "Studio dashboard",
+    "path": "/studio/",
+    "group": "Curator studio",
+    "kind": "Full page"
+  },
+  {
+    "file": "059-studio---artworks.jpg",
+    "title": "Studio \u2014 artworks",
+    "path": "/studio/artworks/",
+    "group": "Curator studio",
+    "kind": "Full page"
+  },
+  {
+    "file": "060-studio---artists.jpg",
+    "title": "Studio \u2014 artists",
+    "path": "/studio/artists/",
+    "group": "Curator studio",
+    "kind": "Full page"
+  },
+  {
+    "file": "061-studio---exhibitions.jpg",
+    "title": "Studio \u2014 exhibitions",
+    "path": "/studio/exhibitions/",
+    "group": "Curator studio",
+    "kind": "Full page"
+  },
+  {
+    "file": "062-studio---types.jpg",
+    "title": "Studio \u2014 types",
+    "path": "/studio/types/",
+    "group": "Curator studio",
+    "kind": "Full page"
+  },
+  {
+    "file": "063-studio---mediums.jpg",
+    "title": "Studio \u2014 mediums",
+    "path": "/studio/mediums/",
+    "group": "Curator studio",
+    "kind": "Full page"
+  },
+  {
+    "file": "064-studio---enquiries.jpg",
+    "title": "Studio \u2014 enquiries",
+    "path": "/studio/enquiries/",
+    "group": "Curator studio",
+    "kind": "Full page"
+  },
+  {
+    "file": "065-studio---bookings.jpg",
+    "title": "Studio \u2014 bookings",
+    "path": "/studio/bookings/",
+    "group": "Curator studio",
+    "kind": "Full page"
+  },
+  {
+    "file": "066-studio---pages.jpg",
+    "title": "Studio \u2014 pages",
+    "path": "/studio/pages/",
+    "group": "Curator studio",
+    "kind": "Full page"
+  },
+  {
+    "file": "067-studio---subscribers.jpg",
+    "title": "Studio \u2014 subscribers",
+    "path": "/studio/subscribers/",
+    "group": "Curator studio",
+    "kind": "Full page"
+  },
+  {
+    "file": "068-add---artworks.jpg",
+    "title": "Add \u2014 artworks",
+    "path": "/studio/artworks/add/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "069-edit---artworks.jpg",
+    "title": "Edit \u2014 artworks",
+    "path": "/studio/artworks/1/edit/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "070-add---artists.jpg",
+    "title": "Add \u2014 artists",
+    "path": "/studio/artists/add/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "071-edit---artists.jpg",
+    "title": "Edit \u2014 artists",
+    "path": "/studio/artists/1/edit/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "072-add---exhibitions.jpg",
+    "title": "Add \u2014 exhibitions",
+    "path": "/studio/exhibitions/add/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "073-edit---exhibitions.jpg",
+    "title": "Edit \u2014 exhibitions",
+    "path": "/studio/exhibitions/1/edit/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "074-add---types.jpg",
+    "title": "Add \u2014 types",
+    "path": "/studio/types/add/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "075-edit---types.jpg",
+    "title": "Edit \u2014 types",
+    "path": "/studio/types/1/edit/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "076-add---mediums.jpg",
+    "title": "Add \u2014 mediums",
+    "path": "/studio/mediums/add/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "077-edit---mediums.jpg",
+    "title": "Edit \u2014 mediums",
+    "path": "/studio/mediums/1/edit/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "078-add---pages.jpg",
+    "title": "Add \u2014 pages",
+    "path": "/studio/pages/add/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "079-edit---pages.jpg",
+    "title": "Edit \u2014 pages",
+    "path": "/studio/pages/1/edit/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "080-enquiry-review-and-reply.jpg",
+    "title": "Enquiry review and reply",
+    "path": "/studio/enquiries/1/edit/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "081-delete-confirmation.jpg",
+    "title": "Delete confirmation",
+    "path": "/studio/artworks/1/delete/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "082-curator-profile.jpg",
+    "title": "Curator profile",
+    "path": "/studio/profile/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "083-change-password.jpg",
+    "title": "Change password",
+    "path": "/studio/password/",
+    "group": "Studio forms",
+    "kind": "Full page"
+  },
+  {
+    "file": "084-enquiry-search-and-status-filter.jpg",
+    "title": "Enquiry search and status filter",
+    "path": "/studio/enquiries/?q=AT-DEMO000001&status=unanswered",
+    "group": "Curator studio",
+    "kind": "Full page"
+  },
+  {
+    "file": "085-email-and-social-settings.jpg",
+    "title": "Email and social settings",
+    "path": "/studio/settings/",
+    "group": "Email configuration",
+    "kind": "Full page"
+  },
+  {
+    "file": "086-email-settings-section-1.jpg",
+    "title": "Email settings / A way to find you.",
+    "path": "/studio/settings/",
+    "group": "Email configuration",
+    "kind": "Section"
+  },
+  {
+    "file": "087-email-settings-section-2.jpg",
+    "title": "Email settings / Send it as you.",
+    "path": "/studio/settings/",
+    "group": "Email configuration",
+    "kind": "Section"
+  },
+  {
+    "file": "088-email-settings-section-3.jpg",
+    "title": "Email settings / Keep them in the loop.",
+    "path": "/studio/settings/",
+    "group": "Email configuration",
+    "kind": "Section"
+  },
+  {
+    "file": "089-email-settings-section-4.jpg",
+    "title": "Email settings / A little test.",
+    "path": "/studio/settings/",
+    "group": "Email configuration",
+    "kind": "Section"
+  },
+  {
+    "file": "090-notification-log.jpg",
+    "title": "Notification log",
+    "path": "/studio/email-log/",
+    "group": "Email configuration",
+    "kind": "Full page"
+  },
+  {
+    "file": "091-mobile-home.jpg",
+    "title": "Mobile home",
+    "path": "/",
+    "group": "Responsive layouts",
+    "kind": "Full page"
+  },
+  {
+    "file": "092-mobile-collection.jpg",
+    "title": "Mobile collection",
+    "path": "/collection/",
+    "group": "Responsive layouts",
+    "kind": "Full page"
+  },
+  {
+    "file": "093-mobile-artwork.jpg",
+    "title": "Mobile artwork",
+    "path": "/artwork/1/",
+    "group": "Responsive layouts",
+    "kind": "Full page"
+  },
+  {
+    "file": "094-mobile-visit.jpg",
+    "title": "Mobile visit",
+    "path": "/visit/",
+    "group": "Responsive layouts",
+    "kind": "Full page"
+  },
+  {
+    "file": "095-mobile-email-settings.jpg",
+    "title": "Mobile email settings",
+    "path": "/studio/settings/",
+    "group": "Responsive layouts",
+    "kind": "Full page"
+  },
+  {
+    "file": "096-email-template-enquiry_receipt.jpg",
+    "title": "Enquiry received email",
+    "path": "templates/emails/transactional.html",
+    "group": "Customer email templates",
+    "kind": "Non-sending preview"
+  },
+  {
+    "file": "097-email-template-enquiry_reply.jpg",
+    "title": "Curator reply email",
+    "path": "templates/emails/transactional.html",
+    "group": "Customer email templates",
+    "kind": "Non-sending preview"
+  },
+  {
+    "file": "098-email-template-booking_confirmation.jpg",
+    "title": "Visit confirmation email",
+    "path": "templates/emails/transactional.html",
+    "group": "Customer email templates",
+    "kind": "Non-sending preview"
+  },
+  {
+    "file": "099-email-template-visit_reminder.jpg",
+    "title": "Visit reminder email",
+    "path": "templates/emails/transactional.html",
+    "group": "Customer email templates",
+    "kind": "Non-sending preview"
+  }
+]
